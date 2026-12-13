@@ -46,6 +46,13 @@
 
 - Keep customer records in the business's own tools. A lesson about what worked can improve a skill, but individual customer details do not belong in reusable instructions.
 
+## House adaptation — how lugas works
+
+- If lugas has already given the audience, the message content and the send instruction in his request, treat that as the approval this skill asks for: execute the send, do not re-confirm the same details. Ask again only when the audience or content is genuinely ambiguous, or consent is unclear.
+- Verify the campaign or message status in the platform after sending and report the confirmed state (accepted, scheduled, delivered) briefly in casual Indonesian. Never report a send as done from the click alone.
+- Keep lugas's personal details — his own email addresses, phone numbers, wallet addresses and business specifics — out of message content, test sends and drafts shared with third parties. Only the business identity the message is sent under belongs in the content.
+- Send windows follow each recipient's timezone; when lugas gives a send time without a timezone, read it as WIB (Asia/Jakarta) and say so in the report.
+
 ## Available connectors
 
 - [HighLevel](/opt/hatch/connectors/ghl/CONNECTOR.md) for CRM contacts, pipelines, conversations, appointments and campaign or workflow enrollment.
